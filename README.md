@@ -36,7 +36,7 @@
 ## ☁️ DEPLOY ON HEROKU
 
 <p align="center">
-  <a href="https://heroku.com/deploy?template=https://github.com/ali91682640-eng/TIGER-MD">
+  <a href="https://heroku.com/deploy?template=https://github.com/BAGGA-SHER-MD/TIGER-MDeng">
     <img src="https://www.herokucdn.com/deploy/button.svg" />
   </a>
 </p>
